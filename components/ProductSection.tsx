@@ -11,17 +11,18 @@ export default function ProductSection() {
 
   const products = [
     {
+      icon: <Zap className="w-8 h-8" />,
+      title: "智能上架工具",
+      description: "支持多平台一键采集上架，提升运营效率",
+      features: ["1688 采集上架", "亚马逊采集上架", "Noon 站内采集", "N码跟卖", "FBP时长修改", "商品内容AI翻译", '图片自动翻译', '销量统计']
+    },
+    {
       icon: <ShoppingCart className="w-8 h-8" />,
       title: "Noon 选品中心",
       description: "基于大数据分析的热销商品推荐，类目 Best Seller 实时更新",
       features: ["热销商品", "类目Best Seller排行榜", "新品列表"]
     },
-    {
-      icon: <Zap className="w-8 h-8" />,
-      title: "智能上架工具",
-      description: "支持多平台一键采集上架，提升运营效率",
-      features: ["1688 采集上架", "亚马逊采集上架", "Noon 站内采集", "N码跟卖", "FBP时长修改", "商品内容AI翻译", '图片自动翻译', '销量统计']
-    }
+
   ]
 
   const containerVariants = {
@@ -131,15 +132,15 @@ export default function ProductSection() {
               <motion.div variants={itemVariants} className="space-y-3">
                 <div className="flex items-center">
                   <Target className="w-5 h-5 mr-3" />
-                  <span>NA 跟卖功能</span>
+                  <span>支持所有N码跟卖</span>
                 </div>
                 <div className="flex items-center">
                   <TrendingUp className="w-5 h-5 mr-3" />
-                  <span>FBP 时长修改至 15 天</span>
+                  <span>FBP 时长修改至 20 天</span>
                 </div>
                 <div className="flex items-center">
                   <Zap className="w-5 h-5 mr-3" />
-                  <span>Noon 站内商品采集</span>
+                  <span>图片AI翻译</span>
                 </div>
               </motion.div>
             </div>
@@ -148,7 +149,7 @@ export default function ProductSection() {
               className="text-center md:text-right"
             >
               <div className="inline-block bg-white/20 backdrop-blur-sm rounded-2xl p-8">
-                <div className="text-4xl md:text-5xl font-bold mb-2">15 天</div>
+                <div className="text-4xl md:text-5xl font-bold mb-2">20 天</div>
                 <div className="text-lg opacity-90">FBP 优化时长</div>
               </div>
             </motion.div>

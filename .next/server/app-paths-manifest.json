@@ -1,8 +1,6 @@
 {
   "/not-found": "app/not-found.js",
-  "/page": "app/page.js",
-  "/about/page": "app/about/page.js",
-  "/tutorials/page": "app/tutorials/page.js",
   "/noon-entry/page": "app/noon-entry/page.js",
-  "/marketplace/page": "app/marketplace/page.js"
+  "/page": "app/page.js",
+  "/about/page": "app/about/page.js"
 }

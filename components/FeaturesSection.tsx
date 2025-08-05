@@ -127,7 +127,7 @@ export default function FeaturesSection() {
             <div className="text-gray-600">采集成功率</div>
           </motion.div>
           <motion.div variants={itemVariants} className="text-center">
-            <div className="text-3xl md:text-4xl font-bold text-primary mb-2">5min</div>
+            <div className="text-3xl md:text-4xl font-bold text-primary mb-2">1min</div>
             <div className="text-gray-600">平均处理时间</div>
           </motion.div>
           <motion.div variants={itemVariants} className="text-center">

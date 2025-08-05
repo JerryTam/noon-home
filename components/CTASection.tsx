@@ -97,15 +97,6 @@ export default function CTASection() {
               联系销售顾问
             </button>
           </motion.div>
-
-          <motion.div
-            variants={itemVariants}
-            className="mt-12 text-center"
-          >
-            <p className="text-gray-400 text-sm">
-              * 无需信用卡，注册即可使用 | 30 天内可随时取消
-            </p>
-          </motion.div>
         </motion.div>
       </div>
     </section>

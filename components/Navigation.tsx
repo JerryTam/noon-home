@@ -25,8 +25,8 @@ export default function Navigation() {
   const navItems = [
     { name: t.nav.home, href: '/' },
     { name: t.nav.noonEntry, href: '/noon-entry' },
-    { name: t.nav.marketplace, href: '/marketplace' },
-    { name: t.nav.tutorials, href: '/tutorials' },
+    // { name: t.nav.marketplace, href: '/marketplace' },
+    // { name: t.nav.tutorials, href: '/tutorials' },
     { name: t.nav.about, href: '/about' },
   ]
 

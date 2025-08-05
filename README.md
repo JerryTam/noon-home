@@ -315,7 +315,7 @@ A: 检查 Lucide React 的导入路径和组件名称是否正确。
 
 - **公司**: 智耕科技
 - **官网**: [https://zhigeng.tech](https://zhigeng.tech)
-- **邮箱**: contact@zhigeng.tech
+- **邮箱**: noonease@163.com
 - **电话**: +86 400-123-4567
 - **地址**: 深圳市南山区科技园
 

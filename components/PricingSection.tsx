@@ -121,14 +121,7 @@ export default function PricingSection() {
                   ))}
                 </ul>
 
-                <button
-                  className={`w-full py-4 px-6 rounded-lg font-semibold transition-all duration-300 ${plan.popular
-                    ? 'bg-gradient-to-r from-primary to-primary-light text-white hover:shadow-lg hover:scale-105'
-                    : 'border-2 border-primary text-primary hover:bg-primary hover:text-white'
-                    }`}
-                >
-                  选择此方案
-                </button>
+              
               </div>
             </motion.div>
           ))}
