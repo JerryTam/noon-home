@@ -61,9 +61,9 @@ export default function AboutPage() {
   ]
 
   const stats = [
-    { number: "100,000+", label: "注册用户" },
-    { number: "5,000,000+", label: "处理商品" },
-    { number: "50+", label: "合作伙伴" },
+    { number: "1000+", label: "注册卖家" },
+    { number: "5,000,000+", label: "上架商品" },
+    { number: "10+", label: "合作平台" },
     { number: "99.9%", label: "服务可用性" }
   ]
 

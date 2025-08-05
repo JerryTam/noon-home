@@ -2,6 +2,7 @@
 
 import { motion } from 'framer-motion'
 import { Check, Star, Zap } from 'lucide-react'
+import { useState } from 'react'
 
 const pricingPlans = [
   {
@@ -61,6 +62,8 @@ const pricingPlans = [
 ]
 
 export default function PricingSection() {
+  const [showQRCode, setShowQRCode] = useState(false)
+
   return (
     <section className="section-padding bg-gray-50">
       <div className="container-custom">
@@ -137,9 +140,54 @@ export default function PricingSection() {
           <p className="text-gray-600 mb-4">
             需要定制化方案？
           </p>
-          <button className="btn-secondary">
-            联系销售团队
-          </button>
+          <div className="relative inline-block">
+            <button 
+              className="btn-secondary"
+              onMouseEnter={() => setShowQRCode(true)}
+              onMouseLeave={() => setShowQRCode(false)}
+            >
+              联系客服
+            </button>
+            
+            {/* QR Code Popup */}
+            {showQRCode && (
+              <motion.div
+                initial={{ opacity: 0, scale: 0.9, y: 10 }}
+                animate={{ opacity: 1, scale: 1, y: 0 }}
+                exit={{ opacity: 0, scale: 0.9, y: 10 }}
+                className="absolute bottom-full left-1/2 transform -translate-x-1/2 mb-3 z-50"
+              >
+                <div className="bg-white rounded-xl shadow-2xl border border-gray-200 p-4 min-w-[200px]">
+                  {/* Arrow */}
+                  <div className="absolute top-full left-1/2 transform -translate-x-1/2 -mt-1">
+                    <div className="w-3 h-3 bg-white border-r border-b border-gray-200 transform rotate-45"></div>
+                  </div>
+                  
+                  <div className="text-center">
+                    <p className="text-sm text-gray-600 mb-3">扫码添加客服微信</p>
+                    
+                    {/* QR Code Placeholder - Replace with actual QR code */}
+                    <div className="w-32 h-32 mx-auto bg-gray-100 rounded-lg flex items-center justify-center mb-3">
+                      <div className="w-24 h-24 bg-gradient-to-br from-gray-300 to-gray-400 rounded-md flex items-center justify-center">
+                        <div className="grid grid-cols-8 gap-0.5">
+                          {[...Array(64)].map((_, i) => (
+                            <div
+                              key={i}
+                              className={`w-1 h-1 ${Math.random() > 0.5 ? 'bg-gray-800' : 'bg-white'} rounded-sm`}
+                            />
+                          ))}
+                        </div>
+                      </div>
+                    </div>
+                    
+                    <p className="text-xs text-gray-500">
+                      微信号: noonease
+                    </p>
+                  </div>
+                </div>
+              </motion.div>
+            )}
+          </div>
         </motion.div>
       </div>
     </section>

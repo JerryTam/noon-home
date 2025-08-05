@@ -15,15 +15,16 @@ export default function Home() {
       <div id="product">
         <ProductSection />
       </div>
-      <div id="pricing">
-        <PricingSection />
-      </div>
+
       <div id="features">
         <FeaturesSection />
       </div>
-      <div id="cta">
-        <CTASection />
+      <div id="pricing">
+        <PricingSection />
       </div>
+      {/* <div id="cta">
+        <CTASection />
+      </div> */}
       <ScrollAnchor />
       <CustomerService />
     </>

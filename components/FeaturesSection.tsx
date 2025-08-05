@@ -33,7 +33,7 @@ export default function FeaturesSection() {
     {
       icon: <Clock className="w-6 h-6" />,
       title: "FBP 时长修改",
-      description: "优化至 15 天，提升客户满意度"
+      description: "优化至 20 天，防止订单超时"
     },
     {
       icon: <Zap className="w-6 h-6" />,

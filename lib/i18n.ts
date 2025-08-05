@@ -212,11 +212,11 @@ export const translations = {
       },
       phone: {
         title: '电话咨询',
-        number: '400-123-4567'
+        number: '199 2760 8972'
       },
       email: {
         title: '邮件咨询',
-        address: 'support@zhigeng.tech'
+        address: 'noonease@163.com'
       },
       online: '客服在线',
       workingHours: '服务时间：周一至周日 9:00-21:00',
@@ -439,11 +439,11 @@ export const translations = {
       },
       phone: {
         title: 'Phone Support',
-        number: '400-123-4567'
+        number: '199 2760 8972'
       },
       email: {
         title: 'Email Support',
-        address: 'support@zhigeng.tech'
+        address: 'noonease@163.com'
       },
       online: 'Support Online',
       workingHours: 'Service Hours: Mon-Sun 9:00-21:00',

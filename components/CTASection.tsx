@@ -52,26 +52,8 @@ export default function CTASection() {
           animate={isInView ? "visible" : "hidden"}
           className="text-center text-white"
         >
-          <motion.span
-            variants={itemVariants}
-            className="inline-block px-4 py-2 bg-primary/20 text-primary-light rounded-full text-sm font-medium mb-6"
-          >
-            🚀 立即开始
-          </motion.span>
-          <motion.h2
-            variants={itemVariants}
-            className="text-3xl md:text-5xl font-bold mb-6"
-          >
-            准备好提升您的
-            <br />
-            <span className="gradient-text">跨境电商业务了吗？</span>
-          </motion.h2>
-          <motion.p
-            variants={itemVariants}
-            className="text-xl text-gray-300 mb-8 max-w-2xl mx-auto"
-          >
-            加入数万名商家的行列，体验专业的 Noon 电商解决方案
-          </motion.p>
+
+
 
           <motion.div
             variants={itemVariants}
@@ -85,18 +67,7 @@ export default function CTASection() {
             ))}
           </motion.div>
 
-          <motion.div
-            variants={itemVariants}
-            className="flex flex-col sm:flex-row gap-4 justify-center items-center"
-          >
-            <button className="bg-primary-gradient text-white px-8 py-4 rounded-lg font-semibold transition-all duration-300 hover:shadow-2xl hover:scale-105 group">
-              立即免费试用
-              <ArrowRight className="ml-2 group-hover:translate-x-1 transition-transform inline" size={20} />
-            </button>
-            <button className="border-2 border-gray-400 text-gray-300 px-8 py-4 rounded-lg font-semibold transition-all duration-300 hover:bg-white hover:text-secondary">
-              联系销售顾问
-            </button>
-          </motion.div>
+
         </motion.div>
       </div>
     </section>
