@@ -6,9 +6,11 @@ import { useState } from 'react'
 
 const pricingPlans = [
   {
-    name: '月度方案',
-    price: '388',
-    period: '月',
+    name: '基础版',
+    price: '488',
+    period: '1个月',
+    days: 30,
+    dailyPrice: '16.3',
     description: '可绑一个店铺',
     features: [
       'Noon链接上架',
@@ -20,10 +22,12 @@ const pricingPlans = [
     icon: Zap
   },
   {
-    name: '季度方案',
-    price: '1,200',
+    name: '专业版',
+    price: '1,500',
     originalPrice: '1,800',
-    period: '季度',
+    period: '半年',
+    days: 180,
+    dailyPrice: '8.3',
     description: '可绑一个店铺',
     features: [
       'Noon链接上架',
@@ -38,10 +42,12 @@ const pricingPlans = [
     icon: Star
   },
   {
-    name: '年度方案',
+    name: '企业版',
     price: '2,800',
     originalPrice: '3,600',
-    period: '年',
+    period: '1年',
+    days: 365,
+    dailyPrice: '7.7',
     description: '可绑定两个店铺 + 运营指导',
     features: [
       '1688采集上架',
@@ -52,6 +58,7 @@ const pricingPlans = [
       '商品内容AI翻译',
       '图片自动翻译',
       '销量统计',
+      'AI助手',
       '不限制链接数量',
       '全方位运营指导',
       '专属客户经理',
@@ -112,6 +119,11 @@ export default function PricingSection() {
                     <span className="line-through text-gray-400 text-lg mr-2">{`${plan.originalPrice ? `¥${plan.originalPrice}` : ''}`}</span>
                     <span className="text-4xl font-bold text-secondary">¥{plan.price}</span>
                     <span className="text-gray-600">/{plan.period}</span>
+                    <div className="mt-2">
+                      <span className="text-sm text-primary font-medium bg-primary/10 px-3 py-1 rounded-full">
+                        每天仅需 ¥{plan.dailyPrice}
+                      </span>
+                    </div>
                   </div>
                 </div>
 

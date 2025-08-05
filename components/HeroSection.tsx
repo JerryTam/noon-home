@@ -135,12 +135,12 @@ export default function HeroSection() {
 
                       {/* Revenue */}
                       <div className="absolute bottom-6 left-1/2 transform -translate-x-1/2 w-18 h-18 lg:w-20 lg:h-20 xl:w-22 xl:h-22 bg-white rounded-2xl shadow-lg flex items-center justify-center border border-gray-100">
-                        <div className="text-2xl">AI</div>
+                        <div className="text-2xl text-primary font-bold">AI</div>
                       </div>
 
                       {/* API */}
                       <div className="absolute top-1/2 left-6 transform -translate-y-1/2 w-18 h-18 lg:w-20 lg:h-20 xl:w-22 xl:h-22 bg-white rounded-2xl shadow-lg flex items-center justify-center border border-gray-100">
-                        <div className="text-sm font-bold text-gray-700">Noon</div>
+                        <div className="text-sm font-bold text-primary">Noon</div>
                       </div>
                     </motion.div>
 
