@@ -30,10 +30,10 @@ export default function Footer() {
                 <Phone size={14} />
                 <span>+86 199 2760 8972</span>
               </div>
-              <div className="flex items-center space-x-2 text-gray-300 text-sm">
+              {/* <div className="flex items-center space-x-2 text-gray-300 text-sm">
                 <MapPin size={14} />
                 <span>深圳市南山区科技园</span>
-              </div>
+              </div> */}
             </div>
           </div>
         </div>

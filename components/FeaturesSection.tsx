@@ -70,23 +70,23 @@ export default function FeaturesSection() {
           animate={isInView ? "visible" : "hidden"}
           className="text-center mb-16"
         >
-          <motion.span
+          {/* <motion.span
             variants={itemVariants}
             className="inline-block px-4 py-2 bg-primary/10 text-primary rounded-full text-sm font-medium mb-4"
           >
             ⚡ 核心功能
-          </motion.span>
+          </motion.span> */}
           <motion.h2
             variants={itemVariants}
             className="text-3xl md:text-4xl font-bold text-secondary mb-6"
           >
-            专业工具，高效运营
+            产品详情介绍
           </motion.h2>
           <motion.p
             variants={itemVariants}
             className="text-xl text-gray-600 max-w-3xl mx-auto"
           >
-            全面覆盖跨境电商运营需求，从选品到上架，从优化到分析
+            全面覆盖运营需求，解决问题
           </motion.p>
         </motion.div>
 

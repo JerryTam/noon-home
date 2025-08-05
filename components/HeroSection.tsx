@@ -1,7 +1,7 @@
 'use client'
 
 import { motion } from 'framer-motion'
-import { Bot, Zap, TrendingUp } from 'lucide-react'
+import { Bot, Zap, TrendingUp, ShoppingCart } from 'lucide-react'
 
 export default function HeroSection() {
   return (
@@ -71,7 +71,7 @@ export default function HeroSection() {
             {/* Stats */}
             <div className="grid grid-cols-3 gap-6 pt-8 border-t border-gray-200">
               <div>
-                <div className="text-2xl font-bold text-primary mb-1">10,00+</div>
+                <div className="text-2xl font-bold text-primary mb-1">1000+</div>
                 <div className="text-sm text-gray-600">活跃卖家</div>
               </div>
               <div>
@@ -92,7 +92,7 @@ export default function HeroSection() {
             transition={{ duration: 0.8, delay: 0.2 }}
             className="relative"
           >
-            <div className="relative w-full h-[500px] lg:h-[700px] xl:h-[800px]">
+            <div className="relative w-full h-[600px] lg:h-[800px] xl:h-[900px]">
               {/* Simple Modern Illustration */}
               <div className="absolute inset-0 flex items-center justify-center">
                 <div className="relative w-full h-full flex items-center justify-center">
@@ -102,19 +102,19 @@ export default function HeroSection() {
                     initial={{ opacity: 0, scale: 0.9 }}
                     animate={{ opacity: 1, scale: 1 }}
                     transition={{ duration: 1 }}
-                    className="relative w-80 h-80 lg:w-96 lg:h-96"
+                    className="relative w-[450px] h-[450px] lg:w-[550px] lg:h-[550px] xl:w-[600px] xl:h-[600px]"
                   >
 
                     {/* Background Circle */}
-                    <div className="absolute inset-0 bg-gradient-to-br from-blue-50 to-purple-50 rounded-full opacity-60"></div>
+                    <div className="absolute -inset-8 lg:-inset-12 xl:-inset-16 bg-gradient-to-br from-blue-50 to-purple-50 rounded-full opacity-60"></div>
 
                     {/* Central AI Brain */}
                     <motion.div
                       animate={{ rotate: [0, 360] }}
                       transition={{ duration: 20, repeat: Infinity, ease: "linear" }}
-                      className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-32 h-32 bg-gradient-to-br from-primary to-primary-light rounded-full shadow-2xl flex items-center justify-center"
+                      className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-36 h-36 lg:w-40 lg:h-40 xl:w-44 xl:h-44 bg-gradient-to-br from-primary to-primary-light rounded-full shadow-2xl flex items-center justify-center"
                     >
-                      <Bot className="w-16 h-16 text-white" />
+                      <Bot className="w-16 h-16 lg:w-18 lg:h-18 xl:w-20 xl:h-20 text-white" />
                     </motion.div>
 
                     {/* Orbiting Elements */}
@@ -124,23 +124,23 @@ export default function HeroSection() {
                       className="absolute inset-0"
                     >
                       {/* Data Analytics */}
-                      <div className="absolute top-8 left-1/2 transform -translate-x-1/2 w-16 h-16 bg-white rounded-2xl shadow-lg flex items-center justify-center border border-gray-100">
-                        <div className="text-2xl">📊</div>
+                      <div className="absolute top-6 left-1/2 transform -translate-x-1/2 w-18 h-18 lg:w-20 lg:h-20 xl:w-22 xl:h-22 bg-gradient-to-br from-primary/10 to-primary-light/10 backdrop-blur-sm rounded-2xl shadow-lg flex items-center justify-center border border-primary/20">
+                        <div className="text-2xl"><Zap className="w-8 h-8 text-primary" /></div>
                       </div>
 
                       {/* Shopping Cart */}
-                      <div className="absolute top-1/2 right-8 transform -translate-y-1/2 w-16 h-16 bg-white rounded-2xl shadow-lg flex items-center justify-center border border-gray-100">
-                        <div className="text-2xl">🛒</div>
+                      <div className="absolute top-1/2 right-6 transform -translate-y-1/2 w-18 h-18 lg:w-20 lg:h-20 xl:w-22 xl:h-22 bg-gradient-to-br from-primary/10 to-primary-light/10 backdrop-blur-sm rounded-2xl shadow-lg flex items-center justify-center border border-primary/20">
+                        <div className="text-2xl"><ShoppingCart className="w-8 h-8 text-primary" /></div>
                       </div>
 
                       {/* Revenue */}
-                      <div className="absolute bottom-8 left-1/2 transform -translate-x-1/2 w-16 h-16 bg-white rounded-2xl shadow-lg flex items-center justify-center border border-gray-100">
-                        <div className="text-2xl">💰</div>
+                      <div className="absolute bottom-6 left-1/2 transform -translate-x-1/2 w-18 h-18 lg:w-20 lg:h-20 xl:w-22 xl:h-22 bg-white rounded-2xl shadow-lg flex items-center justify-center border border-gray-100">
+                        <div className="text-2xl">AI</div>
                       </div>
 
                       {/* API */}
-                      <div className="absolute top-1/2 left-8 transform -translate-y-1/2 w-16 h-16 bg-white rounded-2xl shadow-lg flex items-center justify-center border border-gray-100">
-                        <div className="text-sm font-bold text-gray-700">API</div>
+                      <div className="absolute top-1/2 left-6 transform -translate-y-1/2 w-18 h-18 lg:w-20 lg:h-20 xl:w-22 xl:h-22 bg-white rounded-2xl shadow-lg flex items-center justify-center border border-gray-100">
+                        <div className="text-sm font-bold text-gray-700">Noon</div>
                       </div>
                     </motion.div>
 
@@ -215,7 +215,7 @@ export default function HeroSection() {
                     ))}
 
                     {/* Glow Effect */}
-                    <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-40 h-40 bg-primary/10 rounded-full blur-2xl"></div>
+                    <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-52 h-52 lg:w-60 lg:h-60 xl:w-64 xl:h-64 bg-primary/10 rounded-full blur-2xl"></div>
                   </motion.div>
                 </div>
               </div>

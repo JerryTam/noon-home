@@ -53,17 +53,17 @@ export default function ProductSection() {
           animate={isInView ? "visible" : "hidden"}
           className="text-center mb-16"
         >
-          <motion.span
+          {/* <motion.span
             variants={itemVariants}
             className="inline-block px-4 py-2 bg-primary/10 text-primary rounded-full text-sm font-medium mb-4"
           >
             🎯 核心产品
-          </motion.span>
+          </motion.span> */}
           <motion.h2
             variants={itemVariants}
             className="text-3xl md:text-4xl font-bold text-secondary mb-6"
           >
-            Noon 电商解决方案
+           产品核心功能
           </motion.h2>
           <motion.p
             variants={itemVariants}

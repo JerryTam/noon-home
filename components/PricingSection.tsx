@@ -7,12 +7,13 @@ import { useState } from 'react'
 const pricingPlans = [
   {
     name: '月度方案',
-    price: '600',
+    price: '388',
     period: '月',
     description: '一个店铺',
     features: [
-      'Noon产品采集和上架',
-      '基础数据分析',
+      '可绑定1个店铺',
+      'Noon链接上架',
+      '单个修改FBP时长',
       '客服支持',
       '常规更新维护'
     ],
@@ -26,12 +27,14 @@ const pricingPlans = [
     period: '季度',
     description: '一个店铺',
     features: [
-      '产品采集和上架',
-      '高级数据分析',
-      '优先客服支持',
-      '选品指导',
-      '市场趋势报告',
-      '链接数量300个'
+      '可绑定1个店铺',
+      'Noon链接上架',
+      'N码跟卖',
+      '批量FBP时长修改',
+      '商品内容AI翻译',
+      '图片自动翻译',
+      '销量统计',
+      '链接数量200个'
     ],
     popular: false,
     icon: Star
@@ -44,17 +47,17 @@ const pricingPlans = [
     description: '运营指导，可绑定两个店铺',
     features: [
       '可绑定两个店铺',
-      '全方位运营指导',
-      '专属客户经理',
       '1688采集上架',
+      'Noon链接上架',
       '亚马逊采集上架',
-      'Noon站内采集',
       'N码跟卖',
-      'FBP时长修改',
+      '批量FBP时长修改',
       '商品内容AI翻译',
       '图片自动翻译',
       '销量统计',
-      '不限制链接数量'
+      '不限制链接数量',
+      '全方位运营指导',
+      '专属客户经理',
     ],
     popular: true,
     icon: Star
@@ -124,7 +127,7 @@ export default function PricingSection() {
                   ))}
                 </ul>
 
-              
+
               </div>
             </motion.div>
           ))}
@@ -141,14 +144,14 @@ export default function PricingSection() {
             需要定制化方案？
           </p>
           <div className="relative inline-block">
-            <button 
+            <button
               className="btn-secondary"
               onMouseEnter={() => setShowQRCode(true)}
               onMouseLeave={() => setShowQRCode(false)}
             >
               联系客服
             </button>
-            
+
             {/* QR Code Popup */}
             {showQRCode && (
               <motion.div
@@ -162,10 +165,10 @@ export default function PricingSection() {
                   <div className="absolute top-full left-1/2 transform -translate-x-1/2 -mt-1">
                     <div className="w-3 h-3 bg-white border-r border-b border-gray-200 transform rotate-45"></div>
                   </div>
-                  
+
                   <div className="text-center">
                     <p className="text-sm text-gray-600 mb-3">扫码添加客服微信</p>
-                    
+
                     {/* QR Code Placeholder - Replace with actual QR code */}
                     <div className="w-32 h-32 mx-auto bg-gray-100 rounded-lg flex items-center justify-center mb-3">
                       <div className="w-24 h-24 bg-gradient-to-br from-gray-300 to-gray-400 rounded-md flex items-center justify-center">
@@ -179,10 +182,10 @@ export default function PricingSection() {
                         </div>
                       </div>
                     </div>
-                    
-                    <p className="text-xs text-gray-500">
+
+                    {/* <p className="text-xs text-gray-500">
                       微信号: noonease
-                    </p>
+                    </p> */}
                   </div>
                 </div>
               </motion.div>

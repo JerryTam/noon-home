@@ -12,62 +12,62 @@ export default function CustomerService() {
 
   // 创建一个简单的二维码SVG
   const QRCodeSVG = () => (
-    <svg 
-      width="192" 
-      height="192" 
-      viewBox="0 0 192 192" 
+    <svg
+      width="192"
+      height="192"
+      viewBox="0 0 192 192"
       className="w-48 h-48 mx-auto"
     >
       {/* 二维码模式 */}
-      <rect width="192" height="192" fill="white"/>
-      
+      <rect width="192" height="192" fill="white" />
+
       {/* 左上角定位符 */}
-      <rect x="8" y="8" width="48" height="48" fill="black"/>
-      <rect x="16" y="16" width="32" height="32" fill="white"/>
-      <rect x="24" y="24" width="16" height="16" fill="black"/>
-      
+      <rect x="8" y="8" width="48" height="48" fill="black" />
+      <rect x="16" y="16" width="32" height="32" fill="white" />
+      <rect x="24" y="24" width="16" height="16" fill="black" />
+
       {/* 右上角定位符 */}
-      <rect x="136" y="8" width="48" height="48" fill="black"/>
-      <rect x="144" y="16" width="32" height="32" fill="white"/>
-      <rect x="152" y="24" width="16" height="16" fill="black"/>
-      
+      <rect x="136" y="8" width="48" height="48" fill="black" />
+      <rect x="144" y="16" width="32" height="32" fill="white" />
+      <rect x="152" y="24" width="16" height="16" fill="black" />
+
       {/* 左下角定位符 */}
-      <rect x="8" y="136" width="48" height="48" fill="black"/>
-      <rect x="16" y="144" width="32" height="32" fill="white"/>
-      <rect x="24" y="152" width="16" height="16" fill="black"/>
-      
+      <rect x="8" y="136" width="48" height="48" fill="black" />
+      <rect x="16" y="144" width="32" height="32" fill="white" />
+      <rect x="24" y="152" width="16" height="16" fill="black" />
+
       {/* 数据模块示例 */}
-      <rect x="64" y="8" width="8" height="8" fill="black"/>
-      <rect x="80" y="8" width="8" height="8" fill="black"/>
-      <rect x="104" y="8" width="8" height="8" fill="black"/>
-      <rect x="64" y="24" width="8" height="8" fill="black"/>
-      <rect x="88" y="24" width="8" height="8" fill="black"/>
-      <rect x="112" y="24" width="8" height="8" fill="black"/>
-      
+      <rect x="64" y="8" width="8" height="8" fill="black" />
+      <rect x="80" y="8" width="8" height="8" fill="black" />
+      <rect x="104" y="8" width="8" height="8" fill="black" />
+      <rect x="64" y="24" width="8" height="8" fill="black" />
+      <rect x="88" y="24" width="8" height="8" fill="black" />
+      <rect x="112" y="24" width="8" height="8" fill="black" />
+
       {/* 更多数据模块 */}
-      <rect x="8" y="64" width="8" height="8" fill="black"/>
-      <rect x="24" y="64" width="8" height="8" fill="black"/>
-      <rect x="48" y="64" width="8" height="8" fill="black"/>
-      <rect x="64" y="64" width="8" height="8" fill="black"/>
-      <rect x="88" y="64" width="8" height="8" fill="black"/>
-      <rect x="112" y="64" width="8" height="8" fill="black"/>
-      <rect x="136" y="64" width="8" height="8" fill="black"/>
-      <rect x="152" y="64" width="8" height="8" fill="black"/>
-      <rect x="176" y="64" width="8" height="8" fill="black"/>
-      
+      <rect x="8" y="64" width="8" height="8" fill="black" />
+      <rect x="24" y="64" width="8" height="8" fill="black" />
+      <rect x="48" y="64" width="8" height="8" fill="black" />
+      <rect x="64" y="64" width="8" height="8" fill="black" />
+      <rect x="88" y="64" width="8" height="8" fill="black" />
+      <rect x="112" y="64" width="8" height="8" fill="black" />
+      <rect x="136" y="64" width="8" height="8" fill="black" />
+      <rect x="152" y="64" width="8" height="8" fill="black" />
+      <rect x="176" y="64" width="8" height="8" fill="black" />
+
       {/* 中心区域 */}
-      <rect x="80" y="80" width="32" height="32" fill="black"/>
-      <rect x="88" y="88" width="16" height="16" fill="white"/>
-      <rect x="96" y="96" width="8" height="8" fill="black"/>
-      
+      <rect x="80" y="80" width="32" height="32" fill="black" />
+      <rect x="88" y="88" width="16" height="16" fill="white" />
+      <rect x="96" y="96" width="8" height="8" fill="black" />
+
       {/* 底部数据 */}
-      <rect x="8" y="176" width="8" height="8" fill="black"/>
-      <rect x="24" y="176" width="8" height="8" fill="black"/>
-      <rect x="64" y="176" width="8" height="8" fill="black"/>
-      <rect x="88" y="176" width="8" height="8" fill="black"/>
-      <rect x="136" y="176" width="8" height="8" fill="black"/>
-      <rect x="152" y="176" width="8" height="8" fill="black"/>
-      <rect x="176" y="176" width="8" height="8" fill="black"/>
+      <rect x="8" y="176" width="8" height="8" fill="black" />
+      <rect x="24" y="176" width="8" height="8" fill="black" />
+      <rect x="64" y="176" width="8" height="8" fill="black" />
+      <rect x="88" y="176" width="8" height="8" fill="black" />
+      <rect x="136" y="176" width="8" height="8" fill="black" />
+      <rect x="152" y="176" width="8" height="8" fill="black" />
+      <rect x="176" y="176" width="8" height="8" fill="black" />
     </svg>
   )
 
@@ -94,7 +94,7 @@ export default function CustomerService() {
               ease: "easeInOut"
             }}
           />
-          
+
           {/* Main Button */}
           <motion.button
             onClick={() => setIsOpen(!isOpen)}
@@ -112,7 +112,7 @@ export default function CustomerService() {
                 <Headphones className="w-7 h-7 text-white" />
               )}
             </motion.div>
-            
+
             {/* Online Badge */}
             <motion.div
               className="absolute -top-1 -right-1 w-4 h-4 bg-green-500 rounded-full border-2 border-white"
@@ -229,14 +229,14 @@ export default function CustomerService() {
                 <div className="w-16 h-16 bg-primary/10 rounded-2xl flex items-center justify-center mx-auto mb-4">
                   <QrCode className="w-8 h-8 text-primary" />
                 </div>
-                
+
                 <h3 className="text-2xl font-bold text-gray-900 mb-2">
                   {t.customerService.qrCodeModal.title}
                 </h3>
                 <p className="text-gray-600 mb-6">
                   {t.customerService.qrCodeModal.description}
                 </p>
-                
+
                 {/* QR Code */}
                 <div className="bg-gray-50 rounded-2xl p-4 mb-6">
                   <QRCodeSVG />
@@ -247,7 +247,7 @@ export default function CustomerService() {
                     <div className="w-2 h-2 bg-green-500 rounded-full"></div>
                     <span>{t.customerService.qrCodeModal.onlineStatus}</span>
                   </div>
-                  
+
                   <button
                     onClick={() => setShowQRCode(false)}
                     className="w-full bg-gradient-to-r from-primary to-primary-dark hover:from-primary-dark hover:to-primary text-white py-4 rounded-xl font-semibold transition-all duration-200 transform hover:scale-[1.02]"

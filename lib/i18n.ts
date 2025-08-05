@@ -16,7 +16,7 @@ export const translations = {
       tutorials: 'Noon 教程',
       about: '关于我们',
       noonEntry: 'Noon 入驻',
-      experience: '立即体验'
+      experience: '免费体验'
     },
     // Hero Section
     hero: {
@@ -166,8 +166,8 @@ export const translations = {
         subtitle: '透明定价，无隐藏费用',
         package: {
           title: 'Noon 入驻套餐',
-          price: '¥8,888',
-          originalPrice: '¥12,888',
+          price: '¥1600',
+          originalPrice: '¥2888',
           features: [
             '沙特/阿联酋 VAT 注册',
             'Noon 店铺注册开通',
@@ -232,7 +232,7 @@ export const translations = {
       home: '首页',
       product: '产品介绍',
       features: '核心功能',
-      cta: '立即体验'
+      cta: '免费体验'
     }
   },
   en: {

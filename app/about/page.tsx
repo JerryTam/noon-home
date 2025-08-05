@@ -56,7 +56,7 @@ export default function AboutPage() {
     {
       year: "2024",
       title: "持续进步",
-      description: "用户破 10 万，持续创新为用户创造价值"
+      description: "持续创新为用户创造价值"
     }
   ]
 
@@ -78,9 +78,9 @@ export default function AboutPage() {
             transition={{ duration: 0.8 }}
             className="text-center mb-16"
           >
-            <span className="inline-block px-4 py-2 bg-primary/10 text-primary rounded-full text-sm font-medium mb-4">
+            {/* <span className="inline-block px-4 py-2 bg-primary/10 text-primary rounded-full text-sm font-medium mb-4">
               🏢 关于我们
-            </span>
+            </span> */}
             <h1 className="text-4xl md:text-6xl font-bold text-secondary mb-6">
               连接世界，
               <span className="gradient-text">智耕未来</span>
@@ -229,9 +229,8 @@ export default function AboutPage() {
                   whileInView={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.6, delay: 0.1 * index }}
                   viewport={{ once: true }}
-                  className={`flex flex-col md:flex-row items-center ${
-                    index % 2 === 0 ? 'md:flex-row' : 'md:flex-row-reverse'
-                  }`}
+                  className={`flex flex-col md:flex-row items-center ${index % 2 === 0 ? 'md:flex-row' : 'md:flex-row-reverse'
+                    }`}
                 >
                   <div className={`w-full md:w-5/12 ${index % 2 === 0 ? 'md:text-right' : 'md:text-left'}`}>
                     <div className="bg-white rounded-xl p-6 border border-gray-100 shadow-sm">
@@ -240,11 +239,11 @@ export default function AboutPage() {
                       <p className="text-gray-600">{milestone.description}</p>
                     </div>
                   </div>
-                  
+
                   <div className="w-12 h-12 bg-primary-gradient rounded-full flex items-center justify-center mx-4 my-4 md:my-0 relative z-10">
                     <div className="w-4 h-4 bg-white rounded-full"></div>
                   </div>
-                  
+
                   <div className="w-full md:w-5/12"></div>
                 </motion.div>
               ))}
@@ -269,9 +268,9 @@ export default function AboutPage() {
               如果您对跨境电商充满热情，欢迎加入我们，
               一起创造更美好的商业未来
             </p>
-            <button className="btn-primary">
+            {/* <button className="btn-primary">
               查看招聘信息
-            </button>
+            </button> */}
           </motion.div>
         </div>
       </section>

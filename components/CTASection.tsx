@@ -7,7 +7,7 @@ import { ArrowRight, CheckCircle } from 'lucide-react'
 
 export default function CTASection() {
   const ref = useRef(null)
-  const isInView = useInView(ref, { once: true, threshold: 0.2 })
+ // const isInView = useInView(ref, { once: true, threshold: 0.2 })
 
   const benefits = [
     "免费试用 7 天",
@@ -49,7 +49,7 @@ export default function CTASection() {
         <motion.div
           variants={containerVariants}
           initial="hidden"
-          animate={isInView ? "visible" : "hidden"}
+        //  animate={isInView ? "visible" : "hidden"}
           className="text-center text-white"
         >
 
