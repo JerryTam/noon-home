@@ -7,7 +7,7 @@ import { Database, Download, BarChart3, Shield, Clock, Zap } from 'lucide-react'
 
 export default function FeaturesSection() {
   const ref = useRef(null)
-  const isInView = useInView(ref, { once: true, threshold: 0.2 })
+  const isInView = useInView(ref, { once: true, amount: 0.2 })
 
   const features = [
     {

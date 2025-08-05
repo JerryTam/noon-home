@@ -1,13 +1,9 @@
 'use client'
 
 import { motion } from 'framer-motion'
-import { useInView } from 'framer-motion'
-import { useRef } from 'react'
-import { ArrowRight, CheckCircle } from 'lucide-react'
+import { CheckCircle } from 'lucide-react'
 
 export default function CTASection() {
-  const ref = useRef(null)
- // const isInView = useInView(ref, { once: true, threshold: 0.2 })
 
   const benefits = [
     "免费试用 7 天",
@@ -36,7 +32,7 @@ export default function CTASection() {
   }
 
   return (
-    <section ref={ref} className="section-padding bg-secondary relative overflow-hidden">
+    <section className="section-padding bg-secondary relative overflow-hidden">
       {/* Background Pattern */}
       <div className="absolute inset-0 opacity-10">
         <div className="absolute top-0 left-0 w-full h-full">
@@ -49,7 +45,7 @@ export default function CTASection() {
         <motion.div
           variants={containerVariants}
           initial="hidden"
-        //  animate={isInView ? "visible" : "hidden"}
+          animate="visible"
           className="text-center text-white"
         >
 
