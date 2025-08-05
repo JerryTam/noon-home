@@ -14,7 +14,7 @@ export default function ProductSection() {
       icon: <Zap className="w-8 h-8" />,
       title: "智能上架工具",
       description: "支持多平台一键采集上架，提升运营效率",
-      features: ["1688 采集上架", "亚马逊采集上架", "Noon 站内采集", "N码跟卖", "FBP时长修改", "商品内容AI翻译", '图片自动翻译', '销量统计']
+      features: ["1688 采集上架", "亚马逊采集上架", "Noon链接搬运", "N码跟卖", "FBP时长修改", "商品内容AI翻译", '图片自动翻译', '销量统计']
     },
     {
       icon: <ShoppingCart className="w-8 h-8" />,

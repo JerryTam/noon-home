@@ -704,6 +704,12 @@ video {
 .z-\[60\] {
   z-index: 60;
 }
+.z-\[9999\] {
+  z-index: 9999;
+}
+.z-\[100\] {
+  z-index: 100;
+}
 .mx-4 {
   margin-left: 1rem;
   margin-right: 1rem;
@@ -878,6 +884,12 @@ video {
 .h-full {
   height: 100%;
 }
+.h-40 {
+  height: 10rem;
+}
+.h-60 {
+  height: 15rem;
+}
 .min-h-screen {
   min-height: 100vh;
 }
@@ -962,8 +974,17 @@ video {
 .w-full {
   width: 100%;
 }
+.w-60 {
+  width: 15rem;
+}
 .min-w-\[200px\] {
   min-width: 200px;
+}
+.min-w-\[220px\] {
+  min-width: 220px;
+}
+.min-w-\[250px\] {
+  min-width: 250px;
 }
 .max-w-2xl {
   max-width: 42rem;
@@ -1146,6 +1167,9 @@ video {
 }
 .overflow-hidden {
   overflow: hidden;
+}
+.overflow-visible {
+  overflow: visible;
 }
 .whitespace-nowrap {
   white-space: nowrap;
@@ -1490,6 +1514,10 @@ video {
 }
 .to-yellow-50 {
   --tw-gradient-to: #fefce8 var(--tw-gradient-to-position);
+}
+.object-cover {
+  -o-object-fit: cover;
+     object-fit: cover;
 }
 .p-2 {
   padding: 0.5rem;

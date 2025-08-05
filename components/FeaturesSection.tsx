@@ -120,12 +120,12 @@ export default function FeaturesSection() {
           variants={containerVariants}
           initial="hidden"
           animate={isInView ? "visible" : "hidden"}
-          className="mt-20 grid grid-cols-2 md:grid-cols-4 gap-8"
+          className="mt-20 grid grid-cols-2 md:grid-cols-3 gap-8"
         >
-          <motion.div variants={itemVariants} className="text-center">
+          {/* <motion.div variants={itemVariants} className="text-center">
             <div className="text-3xl md:text-4xl font-bold text-primary mb-2">98%</div>
             <div className="text-gray-600">采集成功率</div>
-          </motion.div>
+          </motion.div> */}
           <motion.div variants={itemVariants} className="text-center">
             <div className="text-3xl md:text-4xl font-bold text-primary mb-2">1min</div>
             <div className="text-gray-600">平均处理时间</div>

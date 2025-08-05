@@ -1,7 +1,7 @@
 'use client'
 
 import { useState } from 'react'
-import { MessageCircle, X, QrCode, Phone, Mail, Headphones } from 'lucide-react'
+import { X, QrCode, Phone, Mail, Headphones } from 'lucide-react'
 import { motion, AnimatePresence } from 'framer-motion'
 import { useLanguage } from './LanguageProvider'
 
@@ -10,66 +10,7 @@ export default function CustomerService() {
   const [showQRCode, setShowQRCode] = useState(false)
   const { t } = useLanguage()
 
-  // 创建一个简单的二维码SVG
-  const QRCodeSVG = () => (
-    <svg
-      width="192"
-      height="192"
-      viewBox="0 0 192 192"
-      className="w-48 h-48 mx-auto"
-    >
-      {/* 二维码模式 */}
-      <rect width="192" height="192" fill="white" />
 
-      {/* 左上角定位符 */}
-      <rect x="8" y="8" width="48" height="48" fill="black" />
-      <rect x="16" y="16" width="32" height="32" fill="white" />
-      <rect x="24" y="24" width="16" height="16" fill="black" />
-
-      {/* 右上角定位符 */}
-      <rect x="136" y="8" width="48" height="48" fill="black" />
-      <rect x="144" y="16" width="32" height="32" fill="white" />
-      <rect x="152" y="24" width="16" height="16" fill="black" />
-
-      {/* 左下角定位符 */}
-      <rect x="8" y="136" width="48" height="48" fill="black" />
-      <rect x="16" y="144" width="32" height="32" fill="white" />
-      <rect x="24" y="152" width="16" height="16" fill="black" />
-
-      {/* 数据模块示例 */}
-      <rect x="64" y="8" width="8" height="8" fill="black" />
-      <rect x="80" y="8" width="8" height="8" fill="black" />
-      <rect x="104" y="8" width="8" height="8" fill="black" />
-      <rect x="64" y="24" width="8" height="8" fill="black" />
-      <rect x="88" y="24" width="8" height="8" fill="black" />
-      <rect x="112" y="24" width="8" height="8" fill="black" />
-
-      {/* 更多数据模块 */}
-      <rect x="8" y="64" width="8" height="8" fill="black" />
-      <rect x="24" y="64" width="8" height="8" fill="black" />
-      <rect x="48" y="64" width="8" height="8" fill="black" />
-      <rect x="64" y="64" width="8" height="8" fill="black" />
-      <rect x="88" y="64" width="8" height="8" fill="black" />
-      <rect x="112" y="64" width="8" height="8" fill="black" />
-      <rect x="136" y="64" width="8" height="8" fill="black" />
-      <rect x="152" y="64" width="8" height="8" fill="black" />
-      <rect x="176" y="64" width="8" height="8" fill="black" />
-
-      {/* 中心区域 */}
-      <rect x="80" y="80" width="32" height="32" fill="black" />
-      <rect x="88" y="88" width="16" height="16" fill="white" />
-      <rect x="96" y="96" width="8" height="8" fill="black" />
-
-      {/* 底部数据 */}
-      <rect x="8" y="176" width="8" height="8" fill="black" />
-      <rect x="24" y="176" width="8" height="8" fill="black" />
-      <rect x="64" y="176" width="8" height="8" fill="black" />
-      <rect x="88" y="176" width="8" height="8" fill="black" />
-      <rect x="136" y="176" width="8" height="8" fill="black" />
-      <rect x="152" y="176" width="8" height="8" fill="black" />
-      <rect x="176" y="176" width="8" height="8" fill="black" />
-    </svg>
-  )
 
   return (
     <>
@@ -239,7 +180,11 @@ export default function CustomerService() {
 
                 {/* QR Code */}
                 <div className="bg-gray-50 rounded-2xl p-4 mb-6">
-                  <QRCodeSVG />
+                  <img
+                    src="/qrcode.jpg"
+                    alt="客服微信二维码"
+                    className="w-80 h-100 mx-auto object-cover rounded-lg"
+                  />
                 </div>
 
                 <div className="space-y-3">

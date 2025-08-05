@@ -12,7 +12,7 @@ export default function ScrollAnchor() {
     { id: 'hero', name: 'hero', label: t.scrollAnchor.home },
     { id: 'product', name: 'product', label: t.scrollAnchor.product },
     { id: 'features', name: 'features', label: t.scrollAnchor.features },
-    { id: 'cta', name: 'cta', label: t.scrollAnchor.cta },
+    // { id: 'cta', name: 'cta', label: t.scrollAnchor.cta },
   ]
 
   useEffect(() => {
@@ -95,13 +95,13 @@ export default function ScrollAnchor() {
                 </div>
 
                 {/* Section number */}
-                <div className={`absolute -left-10 top-1/2 transform -translate-y-1/2 w-6 h-6 rounded-full flex items-center justify-center text-xs font-bold transition-all duration-300 ${
+                {/* <div className={`absolute -left-10 top-1/2 transform -translate-y-1/2 w-6 h-6 rounded-full flex items-center justify-center text-xs font-bold transition-all duration-300 ${
                   isActive
                     ? 'bg-primary text-white shadow-lg scale-110'
                     : 'bg-gray-100 text-gray-400 group-hover:bg-primary/10 group-hover:text-primary'
                 }`}>
                   {index + 1}
-                </div>
+                </div> */}
 
                 {/* Main Dot */}
                 <button

@@ -29,34 +29,34 @@ export default function AboutPage() {
 
   const milestones = [
     {
-      year: "2019",
-      title: "公司成立",
-      description: "智耕科技在深圳成立，开始专注跨境电商工具开发"
-    },
-    {
-      year: "2020",
-      title: "产品上线",
-      description: "首款采集工具正式发布，获得用户广泛好评"
-    },
-    {
-      year: "2021",
-      title: "快速发展",
-      description: "用户突破 1 万，产品功能不断完善"
-    },
-    {
       year: "2022",
-      title: "平台拓展",
-      description: "支持多个主流电商平台，成为行业领先工具"
+      title: "公司成立",
+      description: "智耕科技成立，开始专注跨境电商工具开发"
     },
     {
       year: "2023",
+      title: "产品上线",
+      description: "首款采集工具正式发布，获得用户广泛好评"
+    },
+    // {
+    //   year: "2021",
+    //   title: "快速发展",
+    //   description: "用户突破 1 万，产品功能不断完善"
+    // },
+    // {
+    //   year: "2022",
+    //   title: "平台拓展",
+    //   description: "支持多个主流电商平台，成为行业领先工具"
+    // },
+    {
+      year: "2024",
       title: "技术创新",
       description: "引入 AI 技术，智能化程度大幅提升"
     },
     {
-      year: "2024",
+      year: "2025",
       title: "持续进步",
-      description: "持续创新为用户创造价值"
+      description: "功能不断升级，持续创新为用户创造价值"
     }
   ]
 

@@ -104,7 +104,7 @@ export default function Navigation() {
                   exit={{ opacity: 0, scale: 0.9, y: 10 }}
                   className="absolute top-full left-1/2 transform -translate-x-1/2 mt-3 z-50"
                 >
-                  <div className="bg-white rounded-xl shadow-2xl border border-gray-200 p-4 min-w-[200px]">
+                  <div className="bg-white rounded-xl shadow-2xl border border-gray-200 p-4 min-w-[250px]">
                     {/* Arrow */}
                     <div className="absolute -top-2 left-1/2 transform -translate-x-1/2">
                       <div className="w-3 h-3 bg-white border-l border-t border-gray-200 transform rotate-45"></div>
@@ -113,23 +113,18 @@ export default function Navigation() {
                     <div className="text-center">
                       <p className="text-sm text-gray-600 mb-3">扫码体验产品</p>
                       
-                      {/* QR Code Placeholder */}
-                      <div className="w-32 h-32 mx-auto bg-gray-100 rounded-lg flex items-center justify-center mb-3">
-                        <div className="w-24 h-24 bg-gradient-to-br from-gray-300 to-gray-400 rounded-md flex items-center justify-center">
-                          <div className="grid grid-cols-8 gap-0.5">
-                            {[...Array(64)].map((_, i) => (
-                              <div
-                                key={i}
-                                className={`w-1 h-1 ${Math.random() > 0.5 ? 'bg-gray-800' : 'bg-white'} rounded-sm`}
-                              />
-                            ))}
-                          </div>
-                        </div>
+                      {/* QR Code */}
+                      <div className="w-80 h-100 mx-auto mb-3">
+                        <img 
+                          src="/qrcode.jpg" 
+                          alt="产品体验二维码" 
+                          className="w-full h-full object-cover rounded-lg"
+                        />
                       </div>
                       
-                      <p className="text-xs text-gray-500">
+                      {/* <p className="text-xs text-gray-500">
                         微信号: noonease
-                      </p>
+                      </p> */}
                     </div>
                   </div>
                 </motion.div>
@@ -197,27 +192,22 @@ export default function Navigation() {
                         exit={{ opacity: 0, scale: 0.9 }}
                         className="absolute top-full left-1/2 transform -translate-x-1/2 mt-2 z-50"
                       >
-                        <div className="bg-white rounded-xl shadow-2xl border border-gray-200 p-4 min-w-[200px]">
+                        <div className="bg-white rounded-xl shadow-2xl border border-gray-200 p-4 min-w-[250px]">
                           <div className="text-center">
                             <p className="text-sm text-gray-600 mb-3">扫码体验产品</p>
                             
-                            {/* QR Code Placeholder */}
-                            <div className="w-32 h-32 mx-auto bg-gray-100 rounded-lg flex items-center justify-center mb-3">
-                              <div className="w-24 h-24 bg-gradient-to-br from-gray-300 to-gray-400 rounded-md flex items-center justify-center">
-                                <div className="grid grid-cols-8 gap-0.5">
-                                  {[...Array(64)].map((_, i) => (
-                                    <div
-                                      key={i}
-                                      className={`w-1 h-1 ${Math.random() > 0.5 ? 'bg-gray-800' : 'bg-white'} rounded-sm`}
-                                    />
-                                  ))}
-                                </div>
-                              </div>
+                            {/* QR Code */}
+                            <div className="w-80 h-100 mx-auto mb-3">
+                              <img 
+                                src="/qrcode.jpg" 
+                                alt="产品体验二维码" 
+                                className="w-full h-full object-cover rounded-lg"
+                              />
                             </div>
                             
-                            <p className="text-xs text-gray-500">
+                            {/* <p className="text-xs text-gray-500">
                               微信号: noonease
-                            </p>
+                            </p> */}
                           </div>
                         </div>
                       </motion.div>
