@@ -35,25 +35,24 @@ export default function HeroSection() {
             </p>
 
             {/* Feature Highlights */}
-            <div className="space-y-4">
-              <div className="flex items-center space-x-3">
-                <div className="w-8 h-8 bg-primary/10 rounded-lg flex items-center justify-center">
-                  <TrendingUp className="w-4 h-4 text-primary" />
-
+            <div className="space-y-5">
+              <div className="flex items-center space-x-4">
+                <div className="w-10 h-10 bg-primary/10 rounded-lg flex items-center justify-center">
+                  <TrendingUp className="w-5 h-5 text-primary" />
                 </div>
-                <span className="text-gray-700">Noon选品中心</span>
+                <span className="text-lg font-bold text-gray-800">Noon选品中心</span>
               </div>
-              <div className="flex items-center space-x-3">
-                <div className="w-8 h-8 bg-primary/10 rounded-lg flex items-center justify-center">
-                  <Zap className="w-4 h-4 text-primary" />
+              <div className="flex items-center space-x-4">
+                <div className="w-10 h-10 bg-primary/10 rounded-lg flex items-center justify-center">
+                  <Zap className="w-5 h-5 text-primary" />
                 </div>
-                <span className="text-gray-700">智能上架工具</span>
+                <span className="text-lg font-bold text-gray-800">智能上架工具</span>
               </div>
-              <div className="flex items-center space-x-3">
-                <div className="w-8 h-8 bg-primary/10 rounded-lg flex items-center justify-center">
-                  <Bot className="w-4 h-4 text-primary" />
+              <div className="flex items-center space-x-4">
+                <div className="w-10 h-10 bg-primary/10 rounded-lg flex items-center justify-center">
+                  <Bot className="w-5 h-5 text-primary" />
                 </div>
-                <span className="text-gray-700">图片AI翻译</span>
+                <span className="text-lg font-bold text-gray-800">图片AI翻译</span>
               </div>
             </div>
 
